@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="E-Commerce App">
+    <title>E-Com App</title>
+
+    <!-- Material Symbols Icons -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="index.html" class="logo">ShopEase</a>
+
+        <div class="search-container">
+            <input
+                type="text"
+                id="searchInput"
+                class="search-input"
+                placeholder="Search for products..."
+            >
+
+            <a href="#" class="icon search-icon">
+                <span class="material-symbols-outlined">
+                    search
+                </span>
+            </a>
+        </div>
+
+        <div class="nav-icons">
+            <a href="#" class="icon wishlist-icon">
+                <span class="material-symbols-outlined">
+                    favorite
+                </span>
+            </a>
+
+            <a href="#" class="icon cart-icon-nav">
+                <span class="material-symbols-outlined">
+                    shopping_cart
+                </span>
+            </a>
+        </div>
+    </nav>
+
+
+<div class="products-page">
+    <aside class="side-bar">
+
+    <h3 class="heading-3">Filter By Rating</h3>
+
+    <div class="filter-container">
+
+        <div class="radio-type">
+            <input
+                type="radio"
+                id="rating4"
+                name="rating"
+                data-rating="4"
+            >
+            <label for="rating4">
+                4 Stars & Above
+            </label>
+        </div>
+
+        <div class="radio-type">
+            <input
+                type="radio"
+                id="rating3"
+                name="rating"
+                data-rating="3"
+            >
+            <label for="rating3">
+                3 Stars & Above
+            </label>
+        </div>
+
+        <div class="radio-type">
+            <input
+                type="radio"
+                id="rating2"
+                name="rating"
+                data-rating="2"
+            >
+            <label for="rating2">
+                2 Stars & Above
+            </label>
+        </div>
+
+        <div class="radio-type">
+            <input
+                type="radio"
+                id="rating1"
+                name="rating"
+                data-rating="1"
+            >
+            <label for="rating1">
+                1 Star & Above
+            </label>
+        </div>
+
+        <div class="radio-type">
+            <input
+                type="radio"
+                id="allProducts"
+                name="rating"
+                data-rating="0"
+                checked
+            >
+            <label for="allProducts">
+                All Products
+            </label>
+        </div>
+
+    </div>
+
+</aside>
+    <main class="main">
+    <div id="product"></div>
+</main>
+</div>
+
+<script src="products.js"></script>       <!-- loads products into global scope -->
+<!-- <script src="cart.js"></script>     loads createProductCard into global scope -->
+<script src="script.js"></script>         <!-- uses both -->
+</body>
+</html>

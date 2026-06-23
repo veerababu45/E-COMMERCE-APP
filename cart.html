@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Your Cart - ShopEase">
+    <title>Your Cart - ShopEase</title>
+
+    <!-- Material Symbols Icons -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <a href="index.html" class="logo">ShopEase</a>
+
+        <div class="search-container">
+            <input
+                type="text"
+                id="searchInput"
+                class="search-input"
+                placeholder="Search for products..."
+            >
+            <a href="#" class="icon search-icon">
+                <span class="material-symbols-outlined">search</span>
+            </a>
+        </div>
+
+        <div class="nav-icons">
+            <a href="#" class="icon wishlist-icon">
+                <span class="material-symbols-outlined">favorite</span>
+            </a>
+            <a href="cart.html" class="icon cart-icon-nav">
+                <span class="material-symbols-outlined">shopping_cart</span>
+                <span class="cart-badge" id="cart-badge" style="display:none"></span>
+            </a>
+        </div>
+    </nav>
+
+    <!-- CART SECTION -->
+    <main class="main">
+        <h2 class="heading-2">Your Cart</h2>
+
+        <!-- cart items injected here by cart.js -->
+        <div id="cart" class="cart-container"></div>
+
+        <!-- order summary injected here by cart.js -->
+    </main>
+
+    <!-- cart.js reads from localStorage and renders everything -->
+    <script src="cart.js"></script>
+    
+    
+
+</body>
+</html>
